@@ -3,45 +3,27 @@
 ## General Information 
 API server receives GET-requests and replies with a JSON Object
 ### Examples of possible URLs:
-http://api.survarium.com/v1.0/getnicknamesbypidarray?pids=17083592333428139024%2C7542784095223883934
+http://api.survarium.com/v1.0/getnicknamesbypidarray?pids=17083592333428139024%2C7542784095223883934  
+http://api.survarium.com/v1.0/getmatchstatisticbyid?matchid=3200430&language=english  
+http://api.survarium.com/v1.0/getuserdatabypid?pid=17083592333428139024&language=english  
+http://api.survarium.com/v1.0/getclansamount  
+http://api.survarium.com/v1.0/getmatchescountbypid?pid=17083592333428139024  
+http://api.survarium.com/v1.0/getpublicidbynickname?nickname=%D0%A3%D0%B1%D0%B8%D1%82%D1%8C+%D0%B2%D1%80%D0%B0%D0%B3%D0%B0  
+http://api.survarium.com/v1.0/getmatchesidbypublicid?pid=17083592333428139024&matchAmount=20&offset=0  
+http://api.survarium.com/v1.0/getnicknamesbypidarray?pids=17083592333428139024%2C7542784095223883934  
+http://api.survarium.com/v1.0/getmatchstatisticbyid?matchid=3200430&language=english   
+http://api.survarium.com/v1.0/getuserdatabypid?pid=17083592333428139024&language=english  
+http://api.survarium.com/v1.0/getclansamount   
+http://api.survarium.com/v1.0/getclans?amount=20&offset=0  
+http://api.survarium.com/v1.0/getclaninfo?clanid=1  
+http://api.survarium.com/v1.0/getclanmembers?clanid=1  
+http://api.survarium.com/v1.0/getslotsdict?language=english  
+http://api.survarium.com/v1.0/getitemsdict?language=english  
+http://api.survarium.com/v1.0/getmapsdict?language=english   
+http://api.survarium.com/v1.0/getnewmatchesfrom?timestamp=1451001600&limit=10&offset=0  
+http://api.survarium.com/v1.0/getuserskills?pid=12886876036947614728  
 
-http://api.survarium.com/v1.0/getmatchstatisticbyid?matchid=3200430&language=english
-
-http://api.survarium.com/v1.0/getuserdatabypid?pid=17083592333428139024&language=english
-
-http://api.survarium.com/v1.0/getclansamount
-
-http://api.survarium.com/v1.0/getmatchescountbypid?pid=17083592333428139024
-
-http://api.survarium.com/v1.0/getpublicidbynickname?nickname=%D0%A3%D0%B1%D0%B8%D1%82%D1%8C+%D0%B2%D1%80%D0%B0%D0%B3%D0%B0
-
-http://api.survarium.com/v1.0/getmatchesidbypublicid?pid=17083592333428139024&matchAmount=20&offset=0
-
-http://api.survarium.com/v1.0/getnicknamesbypidarray?pids=17083592333428139024%2C7542784095223883934
-
-http://api.survarium.com/v1.0/getmatchstatisticbyid?matchid=3200430&language=english
-
-http://api.survarium.com/v1.0/getuserdatabypid?pid=17083592333428139024&language=english
-
-http://api.survarium.com/v1.0/getclansamount
-
-http://api.survarium.com/v1.0/getclans?amount=20&offset=0
-
-http://api.survarium.com/v1.0/getclaninfo?clanid=1
-
-http://api.survarium.com/v1.0/getclanmembers?clanid=1
-
-http://api.survarium.com/v1.0/getslotsdict?language=english
-
-http://api.survarium.com/v1.0/getitemsdict?language=english
-
-http://api.survarium.com/v1.0/getmapsdict?language=english
-
-http://api.survarium.com/v1.0/getnewmatchesfrom?timestamp=1451001600&limit=10&offset=0
-
-http://api.survarium.com/v1.0/getuserskills?pid=12886876036947614728
-
-### API Methods
+## API Methods
 Use methods of src/SurvariumAPI class for requests
 
 **getMaxMatchId()**  
@@ -118,7 +100,7 @@ Returns a list of skills and their levels for the user with a specified public i
 string $pid – user public id 
 
 
-### Request to receive keys
+**Request to receive keys**  
 To receive personal keys to access Survarium API, please register here: http://api.survarium.com/register
 Personal keys will be sent to your e-mail
 
