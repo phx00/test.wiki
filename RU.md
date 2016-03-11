@@ -1,6 +1,37 @@
 # SURVARIUM API
 
 ## Общая информация 
+API сервер принимает GET-запросы и отвечает JSON-объектом
+
+## Использование
+Это рекомендумый клиент для использовани API api.survarium.com.
+Вы можете установить его черезер Composer добавив следубщие строки в Ваш composer.json
+
+```
+{
+    "require" : {
+        "survarium/api" : "dev-master@dev"
+    }
+}
+```
+
+Если Вы не используете Composer Вам необходимо добавить следующие строки в Ваш php скрипт.
+
+```
+require  DIR  . '/autoload.php'; 
+```
+где DIR - путь к корневой директории клиента API.
+Вы можете использовать объект $survariumApi для получения желаемой информации:
+
+```
+$survariumApi = new \Survarium\Api\SurvariumApi('test', 'test');
+$maxMatchId = $survariumApi->getMaxMatchId(); 
+```
+
+## Регистрация 
+Для того чтобы получить персональные ключи для доступа к API Вам необходимо заполнить регистрационую форму на api.survarium.com/register и приять Условия Использования API.
+ 
+## Общая информация 
 Api сервер примает запросы методом GET 
 ответом сервера является json объект  
 http://api.survarium.com/v1.0/getnicknamesbypidarray?pids=17083592333428139024%2C7542784095223883934  
