@@ -2,6 +2,35 @@
 
 ## General Information 
 API server receives GET-requests and replies with a JSON Object
+
+### Usage
+It is a recommended example of API client for api.survarium.com.
+You can install it through composer by adding next lines to your composer.json
+
+```
+{
+    "require" : {
+        "survarium/api" : "dev-master@dev"
+    }
+}
+```
+
+If you do not use composer you should add next line to your php script
+
+```
+require  DIR  . '/autoload.php'; 
+```
+where DIR is filepath to root library directory.
+You can use $survariumApi object to retrieve necessary data:
+
+```
+$survariumApi = new \Survarium\Api\SurvariumApi('test', 'test');
+$maxMatchId = $survariumApi->getMaxMatchId(); 
+```
+
+### Register 
+In order to get personal credentials you should fill out a registration form on http://api.survarium.com/register and accept Terms of usage.
+ 
 ### Examples of possible URLs:
 http://api.survarium.com/v1.0/getnicknamesbypidarray?pids=17083592333428139024%2C7542784095223883934  
 http://api.survarium.com/v1.0/getmatchstatisticbyid?matchid=3200430&language=english  
